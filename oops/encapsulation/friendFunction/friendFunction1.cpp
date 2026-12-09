@@ -16,6 +16,12 @@ class Abc
     // friend void display();
     public:
     void friend display(Abc);
+
+
+    void display2()
+    {
+        cout<<a;
+    }
     
 };
 
